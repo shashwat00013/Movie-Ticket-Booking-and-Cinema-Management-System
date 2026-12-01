@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CinemaHub - Admin Login</title>
-    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="1.css">
 
     <style>
         /* Error messages default me hidden */
@@ -26,16 +27,17 @@
         }
 
         /* Khali field: "required" message */
-        .login-form input:user-invalid:placeholder-shown ~ .error-empty {
+        .login-form input:user-invalid:placeholder-shown~.error-empty {
             display: block;
         }
 
         /* Kuch likha hai par galat hai: "invalid" message */
-        .login-form input:user-invalid:not(:placeholder-shown) ~ .error-invalid {
+        .login-form input:user-invalid:not(:placeholder-shown)~.error-invalid {
             display: block;
         }
     </style>
 </head>
+
 <body class="login-body">
     <!-- Login Container -->
     <div class="login-container">
@@ -45,32 +47,18 @@
                 <p>Admin Portal</p>
             </div>
 
-            <!-- Login Form: valid hone par hi admin-dashboard.html khulega -->
-            <form class="login-form" id="loginForm" action="admin-dashboard.html" method="get">
+            <!-- Login Form: JS handles auth and redirect to admin-dashboard.html -->
+            <form class="login-form" id="loginForm" novalidate>
                 <div class="form-group">
-                    <label for="username">Username:</label>
-                    <input
-                        type="text"
-                        id="username"
-                        placeholder="Enter username"
-                        autocomplete="username"
-                        pattern="admin"
-                        title="Username must be: admin"
-                        required>
+                    <label for="username">Username or Email:</label>
+                    <input type="text" id="username" placeholder="Enter username or email" autocomplete="username" required>
                     <small class="field-error error-empty">Username is required.</small>
                     <small class="field-error error-invalid">Username is incorrect.</small>
                 </div>
 
                 <div class="form-group">
                     <label for="password">Password:</label>
-                    <input
-                        type="password"
-                        id="password"
-                        placeholder="Enter password"
-                        autocomplete="current-password"
-                        pattern="admin123"
-                        title="Password is incorrect"
-                        required>
+                    <input type="password" id="password" placeholder="Enter password" autocomplete="current-password" required>
                     <small class="field-error error-empty">Password is required.</small>
                     <small class="field-error error-invalid">Password is incorrect.</small>
                 </div>
@@ -84,9 +72,16 @@
             </form>
 
             <div class="login-footer">
-                <p>Default: <strong>admin</strong> | <strong>admin123</strong></p>
+                <p><a href="admin-register.html">New here? Register</a></p>
+                <p style="margin-top:.8rem;"><a href="../index.html" style="color:#999;font-weight:400;">← Back to CinemaHub Home</a></p>
             </div>
         </div>
     </div>
+
+    <script src="api.js"></script>
+    <script src="data.js"></script>
+    <script src="toast.js"></script>
+    <script src="admin-login.js"></script>
 </body>
+
 </html>
