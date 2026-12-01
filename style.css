@@ -5,6 +5,9 @@ a{color:inherit;text-decoration:none}
 .navbar{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#111114;border-bottom:1px solid #25252b;position:sticky;top:0;z-index:20}
 .logo,.footer-logo{font-size:27px;font-weight:800;letter-spacing:-1px}.logo span,.footer-logo span{color:#ff4d67}
 .navbar nav{display:flex;gap:28px}.navbar nav a{color:#b9b9c2;font-size:14px}.navbar nav a:hover{color:#fff}
+.nav-actions{display:flex;align-items:center;gap:16px}
+.logout-btn{display:inline-block;background:transparent;color:#f4f4f5;border:1px solid #ff4d67;padding:11px 18px;border-radius:8px;font-size:14px;font-weight:700;transition:.2s}
+.logout-btn:hover{background:#ff4d67;color:#fff}
 .nav-btn,.primary-btn{display:inline-block;background:#ff4d67;color:#fff;padding:12px 20px;border-radius:8px;font-size:14px;font-weight:700}
 .hero{min-height:500px;padding:95px 7%;display:flex;align-items:center;background:linear-gradient(90deg,#0d0d10 0%,rgba(13,13,16,.93) 38%,rgba(13,13,16,.4) 100%),radial-gradient(circle at 75% 45%,#6b1d32 0,#29131d 28%,#0d0d10 65%);border-bottom:1px solid #25252b}
 .hero-content{max-width:650px}.eyebrow{color:#ff6178;font-size:12px;font-weight:800;letter-spacing:2px;margin-bottom:10px}
@@ -42,7 +45,7 @@ body>main>section>input,#all,#bollywood,#hollywood{display:none}
 .card-bottom{display:flex;justify-content:space-between;margin-top:16px;align-items:center}.card-bottom span{color:#f5c451;font-size:11px;font-weight:700}.card-bottom a{color:#ff647a;font-size:13px;font-weight:700}
 .upcoming{background:#111114}.note{color:#777783;font-size:12px;margin-top:25px}
 .theater-section{background:#0f0f12}.location-box{border:1px solid #2d2d35;background:#16161b;border-radius:10px;padding:18px 20px;display:flex;align-items:center;gap:15px;margin-bottom:25px}
-.location-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:8px;background:#29171d;color:#ff5d73;font-size:22px}.location-box p{color:#8f8f9a;font-size:12px}.change-location{margin-left:auto;color:#ff6178;font-size:13px}
+.location-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:8px;background:#29171d;color:#ff5d73;font-size:22px}.location-box p{color:#8f8f9a;font-size:12px}.change-location{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 16px;background:#ff4d67;color:#fff;border:1px solid #ff4d67;border-radius:8px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}.change-location:hover{background:#e83d58;border-color:#e83d58}.change-location:focus-visible{outline:2px solid #ff6178;outline-offset:3px}
 .theater-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.theater-card{background:#17171c;border:1px solid #292930;border-radius:11px;padding:24px}
 .theater-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.theater-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:9px;background:#252027;color:#ff6178}.distance{color:#9b9ba4;font-size:12px}
 .theater-card h3{margin-bottom:4px}.theater-card p{color:#8f8f9a;font-size:13px}.features{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0}.features span,.details-tags span{padding:6px 9px;border-radius:5px;background:#222229;color:#a9a9b2;font-size:11px}
@@ -59,20 +62,18 @@ footer{padding:45px 7%;border-top:1px solid #25252b;color:#85858f}footer p{margi
 @media(max-width:900px){.movie-grid,.theater-grid{grid-template-columns:repeat(2,1fr)}.navbar nav{display:none}.details-hero{grid-template-columns:260px 1fr;gap:30px}}
 @media(max-width:650px){.navbar{padding:0 5%}.navbar .nav-btn{display:none}.hero,.section,.theater-section,.show-section,.details-section{padding-left:5%;padding-right:5%}.hero{min-height:450px;padding-top:70px;padding-bottom:70px}.movie-grid,.theater-grid{grid-template-columns:1fr}.section-heading,.show-heading{align-items:flex-start;flex-direction:column}.filter-bar{align-items:stretch;flex-direction:column}.search-box{max-width:none}.location-box{align-items:flex-start;flex-wrap:wrap}.change-location{margin-left:57px}.show-row,.detail-theater{align-items:flex-start;flex-direction:column}.times{justify-content:flex-start}.details-hero{padding-top:45px;grid-template-columns:1fr}.large-poster{width:100%;max-width:330px;height:430px}.details-content h1{font-size:43px}}
 
-/* Movie poster thumbnails: real poster images with a dark overlay for readable text */
-.poster-daayra{background-image:linear-gradient(180deg,rgba(0,0,0,.10),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-vibe{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-game{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.80)),url("https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-supergirl{background-image:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,.78)),url("https://image.tmdb.org/t/p/w780/wZJTidyAi53smx6x4LBFgfQolRU.jpg");background-size:cover;background-position:center}
-.poster-mummy{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.80)),url("https://image.tmdb.org/t/p/w780/wMrV8SLne1jHLeYS0lLrA1Tf86P.jpg");background-size:cover;background-position:center}
-.poster-end{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.80)),url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-vvaan{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.80)),url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-drishyam{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.82)),url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-jailer{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.82)),url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-hunger{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.82)),url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-avengers{background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.80)),url("https://image.tmdb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg");background-size:cover;background-position:center}
-.poster-dune{background-image:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,.80)),url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-.poster-luv{background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=900&q=85");background-size:cover;background-position:center}
-
-/* Keep the details page poster photographic too */
-.large-poster.poster-luv{background-image:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+/* Actual poster images - HTML and CSS only */
+.poster .real-poster, .large-poster .real-poster {
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; object-position:center top; z-index:0; display:block;
+}
+.poster::after, .large-poster::after {
+    z-index:1;
+    background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.08) 38%,rgba(0,0,0,.82) 100%);
+    pointer-events:none;
+}
+.poster .poster-tag, .poster .poster-title, .poster small,
+.large-poster .poster-tag, .large-poster .poster-title, .large-poster small {
+    position:relative; z-index:2; text-shadow:0 2px 9px rgba(0,0,0,.9);
+}
+.poster .poster-tag, .large-poster .poster-tag {background:rgba(0,0,0,.5);}
